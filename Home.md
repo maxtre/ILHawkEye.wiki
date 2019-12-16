@@ -22,7 +22,7 @@ IPs of logged-in players are stored, with last digits hidden (for admins too!) f
 In order to ensure the logged-in player is the one who's actually playing the match, low-quality screenshots are taken during the match. Admins can find them with a query based on player's nickname or (see the table pic) by clicking the hours of collected data. Sent screenshots are also saved in a specific subfolder on player's computer, who can indeed check all of them.
 
 ### Forbidden programs
-The list of running programs are also stored. Programs within a black list of forbidden programs (which is set and can be changed by the ILH Admin Team) are highlighted in the table. Using any of these programs definitely break the "usage of forbidden assistance" rule.<br>
+The list of running programs is also stored. Programs within a black list of forbidden programs (which is set and can be changed by the ILH Admin Team) are highlighted in the table. Using any of these programs definitely break the "usage of forbidden assistance" rule.<br>
 A simple query helps the admins finding two users which happen to share a nice amount of programs. This might be because of using the same computer (which is a possible evidence for the "faking players" accusation), but it should obviously not be a decisive proof. On the other hand, one could play for two different teams by playing on two different computers (or from the same computer, just with two different accounts) and this query would give no help at all - but the IP check might.
 
 # Downfall of Haxball and ILH
