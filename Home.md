@@ -9,8 +9,8 @@ My tool fits in this scenario. Inspired by the now-extinct [Serbian Haxballerz](
 After a successful test in Summer 2017, [it was established as mandatory](https://ilhaxball.forumfree.it/?t=74733720) starting from Season 15 (Autumn 2017) of ILH. Every player is asked to have ILHawkEye on while playing an official match.
 
 ### Login and logout
-![](http://maxtre.altervista.org/ilhawkeye/home.png)
-Players are required to [sign up to ILH site](http://ilhax.altervista.org/register) in advance. When the match is about to start, they should log in via ILHawkEye using the same credentials (the auto-filler is based on last login). Before doing that, they can check the [FAQs](http://maxtre.altervista.org/ilhawkeye/faq.png), where there's a brief description of what the program will or will not do. When the match is over, the player is allowed to logout. Doing that, collected data are sent to ILH Admin Team, which can check them via a handy table.
+![](http://maxtre.altervista.org/ilhawkeye/home.png)<br>
+Players are required to [sign up to ILH site](http://ilhax.altervista.org/register) in advance. When the match is about to start, they should log in via ILHawkEye using the same credentials (the auto-filler is based on last login). Before doing that, they can check the [FAQs](http://maxtre.altervista.org/ilhawkeye/faq.png), where there's a brief description of what the program will or will not do. When the match is over, the player is allowed to logout. Doing that, collected data are sent to ILH Admin Team, which can check them via a handy table.<br>
 ![](http://maxtre.altervista.org/ilhawkeye/data.png)
 
 ### Player's identiy
