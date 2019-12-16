@@ -10,7 +10,8 @@ After a successful test in Summer 2017, [it was established as mandatory](https:
 
 ### Login and logout
 ![](http://maxtre.altervista.org/ilhawkeye/home.png)
-Players are required to [sign up to ILH site](http://ilhax.altervista.org/register) in advance. When the match is about to start, they should log in via ILHawkEye using the same credentials (the auto-filler is based on last login). Before doing that, they can check the [FAQs](http://maxtre.altervista.org/ilhawkeye/faq.png), where there's a brief description of what the program will or will not do. When the match is over, the player is allowed to logout. Doing that, collected data are sent to ILH Admin Team, which can check them via a [handy table](http://maxtre.altervista.org/ilhawkeye/data.png).
+Players are required to [sign up to ILH site](http://ilhax.altervista.org/register) in advance. When the match is about to start, they should log in via ILHawkEye using the same credentials (the auto-filler is based on last login). Before doing that, they can check the [FAQs](http://maxtre.altervista.org/ilhawkeye/faq.png), where there's a brief description of what the program will or will not do. When the match is over, the player is allowed to logout. Doing that, collected data are sent to ILH Admin Team, which can check them via a handy table.
+![](http://maxtre.altervista.org/ilhawkeye/data.png)
 
 ### Player's identiy
 IPs of logged-in players are stored, with last digits hidden (for admins too!) for privacy reasons. A simple query helps the admins finding two users which happen to send similar IPs (even in different matchdays). It's up to them to examine in depth on a case-by-case basis and decide if evedencies are enough for the accusation of "faking players".
